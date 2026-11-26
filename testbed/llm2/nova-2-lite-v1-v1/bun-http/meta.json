@@ -1,0 +1,12 @@
+{
+  "app": "bun-http",
+  "config": "nova-2-lite-v1-v1",
+  "provider": "bedrock:global.amazon.nova-2-lite-v1:0",
+  "model": "global.amazon.nova-2-lite-v1:0",
+  "prompt": "v1",
+  "unsupported_stack": true,
+  "language": "JavaScript/TypeScript",
+  "generated": true,
+  "seconds": 4.3,
+  "error": null
+}

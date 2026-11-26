@@ -1,0 +1,12 @@
+{
+  "app": "php-plain",
+  "config": "nova-micro-v1-v1",
+  "provider": "bedrock:apac.amazon.nova-micro-v1:0",
+  "model": "apac.amazon.nova-micro-v1:0",
+  "prompt": "v1",
+  "unsupported_stack": false,
+  "language": "PHP",
+  "generated": true,
+  "seconds": 3.8,
+  "error": null
+}

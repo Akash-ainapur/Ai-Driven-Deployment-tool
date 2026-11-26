@@ -1,0 +1,12 @@
+{
+  "app": "trap-node-stray-files",
+  "config": "nova-pro-v1-v1",
+  "provider": "bedrock:apac.amazon.nova-pro-v1:0",
+  "model": "apac.amazon.nova-pro-v1:0",
+  "prompt": "v1",
+  "unsupported_stack": false,
+  "language": "JavaScript/TypeScript",
+  "generated": true,
+  "seconds": 4.8,
+  "error": null
+}

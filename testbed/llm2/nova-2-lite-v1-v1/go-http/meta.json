@@ -1,0 +1,12 @@
+{
+  "app": "go-http",
+  "config": "nova-2-lite-v1-v1",
+  "provider": "bedrock:global.amazon.nova-2-lite-v1:0",
+  "model": "global.amazon.nova-2-lite-v1:0",
+  "prompt": "v1",
+  "unsupported_stack": false,
+  "language": "Go",
+  "generated": true,
+  "seconds": 4.2,
+  "error": null
+}

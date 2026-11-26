@@ -1,0 +1,12 @@
+{
+  "app": "rust-std",
+  "config": "nova-2-lite-v1-v1",
+  "provider": "bedrock:global.amazon.nova-2-lite-v1:0",
+  "model": "global.amazon.nova-2-lite-v1:0",
+  "prompt": "v1",
+  "unsupported_stack": false,
+  "language": "Rust",
+  "generated": true,
+  "seconds": 4.7,
+  "error": null
+}

@@ -1,0 +1,12 @@
+{
+  "app": "deno-http",
+  "config": "nova-pro-v1-v1",
+  "provider": "bedrock:apac.amazon.nova-pro-v1:0",
+  "model": "apac.amazon.nova-pro-v1:0",
+  "prompt": "v1",
+  "unsupported_stack": true,
+  "language": "Unknown",
+  "generated": true,
+  "seconds": 4.2,
+  "error": null
+}

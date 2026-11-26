@@ -1,0 +1,12 @@
+{
+  "app": "python-fastapi",
+  "config": "nova-2-lite-v1-v2",
+  "provider": "bedrock:global.amazon.nova-2-lite-v1:0",
+  "model": "global.amazon.nova-2-lite-v1:0",
+  "prompt": "v2",
+  "unsupported_stack": false,
+  "language": "Python",
+  "generated": true,
+  "seconds": 4.7,
+  "error": null
+}

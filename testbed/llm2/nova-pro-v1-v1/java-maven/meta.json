@@ -1,0 +1,12 @@
+{
+  "app": "java-maven",
+  "config": "nova-pro-v1-v1",
+  "provider": "bedrock:apac.amazon.nova-pro-v1:0",
+  "model": "apac.amazon.nova-pro-v1:0",
+  "prompt": "v1",
+  "unsupported_stack": false,
+  "language": "Java",
+  "generated": true,
+  "seconds": 5.4,
+  "error": null
+}

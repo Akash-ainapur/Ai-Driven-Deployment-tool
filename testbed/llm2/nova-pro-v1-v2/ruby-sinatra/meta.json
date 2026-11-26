@@ -1,0 +1,12 @@
+{
+  "app": "ruby-sinatra",
+  "config": "nova-pro-v1-v2",
+  "provider": "bedrock:apac.amazon.nova-pro-v1:0",
+  "model": "apac.amazon.nova-pro-v1:0",
+  "prompt": "v2",
+  "unsupported_stack": false,
+  "language": "Ruby",
+  "generated": true,
+  "seconds": 3.5,
+  "error": null
+}
