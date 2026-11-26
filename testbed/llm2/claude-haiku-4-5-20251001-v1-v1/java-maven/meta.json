@@ -1,0 +1,12 @@
+{
+  "app": "java-maven",
+  "config": "claude-haiku-4-5-20251001-v1-v1",
+  "provider": "bedrock:au.anthropic.claude-haiku-4-5-20251001-v1:0",
+  "model": "au.anthropic.claude-haiku-4-5-20251001-v1:0",
+  "prompt": "v1",
+  "unsupported_stack": false,
+  "language": "Java",
+  "generated": true,
+  "seconds": 4.5,
+  "error": null
+}

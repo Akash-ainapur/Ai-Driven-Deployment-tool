@@ -1,0 +1,12 @@
+{
+  "app": "dotnet-minimal",
+  "config": "claude-sonnet-4-6-v2",
+  "provider": "bedrock:au.anthropic.claude-sonnet-4-6",
+  "model": "au.anthropic.claude-sonnet-4-6",
+  "prompt": "v2",
+  "unsupported_stack": true,
+  "language": "Unknown",
+  "generated": true,
+  "seconds": 4.3,
+  "error": null
+}

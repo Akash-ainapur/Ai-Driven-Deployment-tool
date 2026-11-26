@@ -1,0 +1,12 @@
+{
+  "app": "rust-std",
+  "config": "claude-sonnet-4-6-v1",
+  "provider": "bedrock:au.anthropic.claude-sonnet-4-6",
+  "model": "au.anthropic.claude-sonnet-4-6",
+  "prompt": "v1",
+  "unsupported_stack": false,
+  "language": "Rust",
+  "generated": true,
+  "seconds": 5.0,
+  "error": null
+}

@@ -1,0 +1,12 @@
+{
+  "app": "python-flask",
+  "config": "claude-sonnet-4-6-v2",
+  "provider": "bedrock:au.anthropic.claude-sonnet-4-6",
+  "model": "au.anthropic.claude-sonnet-4-6",
+  "prompt": "v2",
+  "unsupported_stack": false,
+  "language": "Python",
+  "generated": true,
+  "seconds": 3.7,
+  "error": null
+}

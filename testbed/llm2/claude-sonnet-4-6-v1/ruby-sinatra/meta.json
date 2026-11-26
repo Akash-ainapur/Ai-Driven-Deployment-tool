@@ -1,0 +1,12 @@
+{
+  "app": "ruby-sinatra",
+  "config": "claude-sonnet-4-6-v1",
+  "provider": "bedrock:au.anthropic.claude-sonnet-4-6",
+  "model": "au.anthropic.claude-sonnet-4-6",
+  "prompt": "v1",
+  "unsupported_stack": false,
+  "language": "Ruby",
+  "generated": true,
+  "seconds": 6.4,
+  "error": null
+}

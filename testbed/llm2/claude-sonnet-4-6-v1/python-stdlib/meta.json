@@ -1,0 +1,12 @@
+{
+  "app": "python-stdlib",
+  "config": "claude-sonnet-4-6-v1",
+  "provider": "bedrock:au.anthropic.claude-sonnet-4-6",
+  "model": "au.anthropic.claude-sonnet-4-6",
+  "prompt": "v1",
+  "unsupported_stack": false,
+  "language": "Python",
+  "generated": true,
+  "seconds": 4.7,
+  "error": null
+}
