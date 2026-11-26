@@ -1,0 +1,9 @@
+{
+  "app": "static-html",
+  "unsupported_stack": false,
+  "language": "HTML/Static",
+  "framework": "Static Website",
+  "pipeline_would_use_llm": false,
+  "seconds": 1.2,
+  "generated": true
+}

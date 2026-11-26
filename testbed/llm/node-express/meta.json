@@ -1,0 +1,9 @@
+{
+  "app": "node-express",
+  "unsupported_stack": false,
+  "language": "JavaScript/TypeScript",
+  "framework": "Express",
+  "pipeline_would_use_llm": false,
+  "seconds": 1.5,
+  "generated": true
+}

@@ -1,0 +1,9 @@
+{
+  "app": "rust-std",
+  "unsupported_stack": false,
+  "language": "Rust",
+  "framework": "Unknown",
+  "pipeline_would_use_llm": false,
+  "seconds": 2.7,
+  "generated": true
+}

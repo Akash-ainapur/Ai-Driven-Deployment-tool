@@ -1,0 +1,9 @@
+{
+  "app": "java-maven",
+  "unsupported_stack": false,
+  "language": "Java",
+  "framework": "Maven / Spring Boot",
+  "pipeline_would_use_llm": false,
+  "seconds": 1.6,
+  "generated": true
+}

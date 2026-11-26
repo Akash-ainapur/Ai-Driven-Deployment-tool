@@ -1,0 +1,9 @@
+{
+  "app": "node-vite-react",
+  "unsupported_stack": false,
+  "language": "JavaScript/TypeScript",
+  "framework": "React",
+  "pipeline_would_use_llm": false,
+  "seconds": 2.0,
+  "generated": true
+}

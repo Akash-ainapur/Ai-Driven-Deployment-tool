@@ -1,0 +1,9 @@
+{
+  "app": "java-gradle",
+  "unsupported_stack": false,
+  "language": "Java",
+  "framework": "Gradle",
+  "pipeline_would_use_llm": false,
+  "seconds": 2.6,
+  "generated": true
+}

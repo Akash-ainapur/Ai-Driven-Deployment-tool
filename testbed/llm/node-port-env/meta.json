@@ -1,0 +1,9 @@
+{
+  "app": "node-port-env",
+  "unsupported_stack": false,
+  "language": "JavaScript/TypeScript",
+  "framework": "Node.js (Generic)",
+  "pipeline_would_use_llm": false,
+  "seconds": 1.9,
+  "generated": true
+}

@@ -1,0 +1,9 @@
+{
+  "app": "python-fastapi",
+  "unsupported_stack": false,
+  "language": "Python",
+  "framework": "FastAPI",
+  "pipeline_would_use_llm": false,
+  "seconds": 598.4,
+  "generated": false
+}

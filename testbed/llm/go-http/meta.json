@@ -1,0 +1,9 @@
+{
+  "app": "go-http",
+  "unsupported_stack": false,
+  "language": "Go",
+  "framework": "Go (Modules)",
+  "pipeline_would_use_llm": false,
+  "seconds": 1.8,
+  "generated": true
+}

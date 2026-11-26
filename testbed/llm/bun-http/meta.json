@@ -1,0 +1,9 @@
+{
+  "app": "bun-http",
+  "unsupported_stack": true,
+  "language": "JavaScript/TypeScript",
+  "framework": "Node.js (Generic)",
+  "pipeline_would_use_llm": false,
+  "seconds": 522.6,
+  "generated": false
+}

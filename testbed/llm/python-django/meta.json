@@ -1,0 +1,9 @@
+{
+  "app": "python-django",
+  "unsupported_stack": false,
+  "language": "Python",
+  "framework": "Django",
+  "pipeline_would_use_llm": false,
+  "seconds": 4.0,
+  "generated": true
+}

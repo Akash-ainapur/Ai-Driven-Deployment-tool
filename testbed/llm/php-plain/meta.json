@@ -1,0 +1,9 @@
+{
+  "app": "php-plain",
+  "unsupported_stack": false,
+  "language": "PHP",
+  "framework": "Unknown",
+  "pipeline_would_use_llm": false,
+  "seconds": 3.2,
+  "generated": true
+}

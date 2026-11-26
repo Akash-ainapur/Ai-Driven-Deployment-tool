@@ -1,0 +1,1 @@
+{ "name": "bun-http", "scripts": { "start": "bun run index.ts" } }

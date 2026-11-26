@@ -1,0 +1,9 @@
+{
+  "app": "ruby-sinatra",
+  "unsupported_stack": false,
+  "language": "Ruby",
+  "framework": "Ruby (Bundler)",
+  "pipeline_would_use_llm": false,
+  "seconds": 2.6,
+  "generated": true
+}

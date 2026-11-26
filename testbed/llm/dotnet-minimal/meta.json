@@ -1,0 +1,9 @@
+{
+  "app": "dotnet-minimal",
+  "unsupported_stack": true,
+  "language": "Unknown",
+  "framework": "Unknown",
+  "pipeline_would_use_llm": true,
+  "seconds": 1.5,
+  "generated": true
+}

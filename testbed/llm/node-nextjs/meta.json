@@ -1,0 +1,9 @@
+{
+  "app": "node-nextjs",
+  "unsupported_stack": false,
+  "language": "JavaScript/TypeScript",
+  "framework": "Next.js",
+  "pipeline_would_use_llm": false,
+  "seconds": 2.3,
+  "generated": true
+}

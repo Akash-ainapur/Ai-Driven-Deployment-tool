@@ -1,0 +1,9 @@
+{
+  "app": "python-stdlib",
+  "unsupported_stack": false,
+  "language": "Python",
+  "framework": "Python (Generic)",
+  "pipeline_would_use_llm": false,
+  "seconds": 3.7,
+  "generated": true
+}

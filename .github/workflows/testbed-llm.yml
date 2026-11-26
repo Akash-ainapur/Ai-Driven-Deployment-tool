@@ -1,0 +1,92 @@
+name: Deployment testbed (LLM-generated Dockerfiles)
+
+# Builds, runs and HTTP-probes the Dockerfiles that testbed/llm_run.py generated with the
+# real LLM providers (the tool's fallback path), to measure LLM generation effectiveness.
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "testbed/llm/**"
+      - ".github/workflows/testbed-llm.yml"
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    outputs:
+      apps: ${{ steps.list.outputs.apps }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: list
+        run: echo "apps=$(ls testbed/llm | jq -R -s -c 'split("\n")[:-1]')" >> "$GITHUB_OUTPUT"
+
+  case:
+    needs: discover
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        app: ${{ fromJson(needs.discover.outputs.apps) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Assemble app + LLM Dockerfile
+        run: |
+          ws="$RUNNER_TEMP/ws"; mkdir -p "$ws"
+          src=testbed/apps/${{ matrix.app }}; [ -d "$src" ] || src=testbed/apps-unsupported/${{ matrix.app }}
+          cp -r "$src"/. "$ws"/; rm -f "$ws/expect.json"
+          cp testbed/llm/${{ matrix.app }}/Dockerfile "$ws/Dockerfile"
+          cp testbed/llm/${{ matrix.app }}/meta.json "$RUNNER_TEMP/result.json"
+          echo "--- Dockerfile ---"; cat "$ws/Dockerfile"
+      - name: Build, run and probe
+        run: |
+          ws="$RUNNER_TEMP/ws"
+          EXPOSE=$(grep -iE '^\s*EXPOSE\s+[0-9]+' "$ws/Dockerfile" | head -1 | grep -oE '[0-9]+' | head -1 || true)
+          build=false; run=false; http=false
+          if docker build -t case "$ws"; then
+            build=true
+            if [ -n "$EXPOSE" ]; then
+              # deployer injects PORT=<EXPOSE>, as the tool's k8s manifest does
+              docker run -d --name app -e PORT=$EXPOSE -p 18080:$EXPOSE case && sleep 3
+              if [ "$(docker inspect -f '{{.State.Running}}' app)" = "true" ]; then run=true; fi
+              for i in $(seq 1 20); do
+                code=$(curl -s -o /dev/null -w '%{http_code}' "http://127.0.0.1:18080/" || true)
+                if [ "$code" -ge 200 ] && [ "$code" -lt 400 ]; then http=true; break; fi
+                sleep 2
+              done
+              docker logs app 2>&1 | tail -20 || true
+            fi
+          fi
+          python3 - "$build" "$run" "$http" "$EXPOSE" <<'EOF'
+          import json, os, sys
+          p = os.environ["RUNNER_TEMP"] + "/result.json"
+          r = json.load(open(p))
+          r["build_ok"], r["run_ok"], r["http_ok"] = [a == "true" for a in sys.argv[1:4]]
+          r["expose"] = sys.argv[4] or None
+          json.dump(r, open(p, "w"), indent=2)
+          EOF
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: result-${{ matrix.app }}
+          path: ${{ runner.temp }}/result.json
+
+  summary:
+    needs: case
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: results
+      - name: Ladder table
+        run: |
+          python3 - <<'EOF' >> "$GITHUB_STEP_SUMMARY"
+          import glob, json
+          rows = [json.load(open(p)) for p in sorted(glob.glob("results/*/result.json"))]
+          mark = lambda v: "✅" if v else "❌"
+          print("| app | unsupported stack | generated | build | runs | HTTP |")
+          print("|---|---|---|---|---|---|")
+          for r in rows:
+              print("| %s | %s | %s | %s | %s | %s |" % (r["app"], mark(r["unsupported_stack"]), mark(r["generated"]), mark(r.get("build_ok")), mark(r.get("run_ok")), mark(r.get("http_ok"))))
+          print("\n**HTTP-verified: %d / %d**" % (sum(1 for r in rows if r.get("http_ok")), len(rows)))
+          EOF

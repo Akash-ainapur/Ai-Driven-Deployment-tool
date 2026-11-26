@@ -1,0 +1,9 @@
+{
+  "app": "trap-node-stray-files",
+  "unsupported_stack": false,
+  "language": "JavaScript/TypeScript",
+  "framework": "Express",
+  "pipeline_would_use_llm": false,
+  "seconds": 2.0,
+  "generated": true
+}
